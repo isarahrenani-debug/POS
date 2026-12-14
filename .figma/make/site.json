@@ -1,0 +1,10 @@
+{
+  "description": "Streamline retail operations with a modern POS dashboard for electronics stores, enabling fast sales processing, real-time inventory tracking, and detailed analytics.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
