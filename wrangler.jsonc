@@ -1,0 +1,14 @@
+{
+  // Serves the DGLAND POS prototype at sararenani.com/pos
+  "name": "sara-renani-pos",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "sararenani.com/pos*", "zone_name": "sararenani.com" },
+    { "pattern": "www.sararenani.com/pos*", "zone_name": "sararenani.com" }
+  ]
+}
